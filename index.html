@@ -33,7 +33,7 @@ select{background:var(--bg);color:var(--ink);border:1px solid var(--line);max-wi
 <li><b>Restart the game.</b></li>
 </ol></section>
 <section class="soft"><h2>The gecko code</h2><button id="copy" type="button">Copy the code</button>
-<pre id="code" tabindex="0">C20C0770 0000002F
+<pre id="code" tabindex="0">C20C0770 00000038
 A0830000 7C651B78
 7C8903A6 38C00000
 2C040000 4182003C
@@ -55,6 +55,15 @@ A0830000 7C651B78
 3908027C 4200FFE4
 4E800020 88A80252
 88C80256 88E80257
+7CC93B79 40820044
+89280259 2C090001
+40820038 89280254
+2C090009 4082002C
+3D208035 61293B91
+89490000 280A0008
+40810014 89490001
+280A0008 4181000C
+38C00001 7D475378
 28060001 4D810020
 28070008 4D810020
 1CC60009 7CC63A14
@@ -89,6 +98,7 @@ A0830000 7C651B78
 <li>Player 1's 1st copy always uses the normal files.</li>
 <li>Player 2's 1st copy also uses the normal files if Player 1 doesn't have that character.</li>
 <li>A copy with no custom files looks like the normal character.</li>
+<li>The MVP screen shows the texture the MVP wore in the game.</li>
 <li>You only see textures installed on your own computer.</li>
 <li>Characters still count as themselves in the stats.</li></ul></section>
 <section class="soft"><h2>Making textures: the file names</h2>
